@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WORLD SEARCH</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <div class="sk-logo">SK</div>
+    <h1>WORLD SEARCH</h1>
+    <p>Explore the World of Internet</p>
+    <p class="tagline">Search Beyond Limits ✨</p>
+</header>
+
+    <main>
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search anything in the world..."
+            >
+            <button onclick="searchWorld()">Search</button>
+        </div>
+
+        <div class="categories">
+            <button onclick="setCategory('web')">🌐 Web</button>
+            <button onclick="setCategory('images')">🖼️ Images</button>
+            <button onclick="setCategory('videos')">🎬 Videos</button>
+            <button onclick="setCategory('news')">📰 News</button>
+            <button onclick="setCategory('wiki')">📚 Wikipedia</button>
+        </div>
+
+        <p id="message">Your World. Your Search.</p>
+    </main>
+
+    <footer>
+        <p>© 2026 WORLD SEARCH | Explore Without Limits</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
