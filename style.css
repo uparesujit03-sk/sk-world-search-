@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-top: 90px;
+}
+
+.sk-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #1e40af;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    border: 3px solid #dbeafe;
+    margin: 10px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #1e3a8a;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 18px;
+}
+
+.tagline {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    text-align: center;
+    margin-top: 65px;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #2563eb;
+}
+
+.search-box button {
+    padding: 15px 30px;
+    background: #1e40af;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.categories button {
+    padding: 12px 20px;
+    background: white;
+    color: #1e40af;
+    border: 1px solid #cbd5e1;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.categories button:hover {
+    background: #1e40af;
+    color: white;
+}
+
+#message {
+    margin-top: 35px;
+    font-size: 20px;
+    color: #475569;
+}
+
+footer {
+    margin-top: auto;
+    padding: 30px;
+    color: #64748b;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+}
+
+/* SK WORLD SEARCH - PREMIUM FINISH */
+
+.sk-logo {
+    box-shadow: 0 4px 12px rgba(30, 64, 175, 0.20);
+    transition: 0.3s ease;
+}
+
+.sk-logo:hover {
+    transform: scale(1.08);
+}
+
+.search-box input {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.search-box button {
+    box-shadow: 0 4px 12px rgba(30, 64, 175, 0.20);
+    transition: 0.3s ease;
+}
+
+.search-box button:hover {
+    background: #172554;
+    transform: translateY(-2px);
+}
+
+.categories button {
+    transition: 0.3s ease;
+}
+
+.categories button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(30, 64, 175, 0.15);
+}
+
+footer {
+    letter-spacing: 0.5px;
+}
+
+/* STEP 3 - SEARCH BAR UPGRADE */
+
+.search-box {
+    background: white;
+    padding: 6px;
+    border: 1px solid #dbe3ef;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.07);
+}
+
+.search-box input {
+    border: none;
+    box-shadow: none;
+    background: transparent;
+}
+
+.search-box input:focus {
+    outline: none;
+}
+
+.search-box:focus-within {
+    border-color: #1e40af;
+    box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.10);
+}
+
+.search-box button {
+    border-radius: 9px;
+    font-weight: bold;
+    min-width: 110px;
+}
+
+.categories button {
+    font-size: 14px;
+    font-weight: 500;
+}
